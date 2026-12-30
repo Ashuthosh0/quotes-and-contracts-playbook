@@ -1,0 +1,34 @@
+{
+  "list_version": "2026-12-A",
+  "currency": "GBP",
+  "days_open": 30,
+  "tax_rate": "0.20",
+  "deposit_share": "0.40",
+  "products": {
+    "build": {"label": "Setup and build", "charged": "one-off", "price": "2400.00"},
+    "support": {"label": "Support plan", "charged": "monthly", "price": "180.00"},
+    "seat": {
+      "label": "User seats",
+      "charged": "monthly",
+      "tier_method": "graduated",
+      "tiers": [
+        {"starts_at": 1, "price": "30.00"},
+        {"starts_at": 11, "price": "26.00"},
+        {"starts_at": 51, "price": "22.00"}
+      ],
+      "depends_on": ["support"]
+    }
+  },
+  "sign_off": {
+    "discount": [
+      {"at_most": "0.05", "who": null},
+      {"at_most": "0.15", "who": "sales lead"},
+      {"at_most": "0.25", "who": "director"}
+    ],
+    "normal_payment_days": 30,
+    "slow_payment": "finance",
+    "altered_terms": "legal",
+    "large_deal_from": "20000.00",
+    "large_deal": "director"
+  }
+}

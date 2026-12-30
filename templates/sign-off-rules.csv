@@ -1,0 +1,9 @@
+trigger,starts_at,ends_at,who_decides,working_hours_to_answer,deputy,when_time_runs_out,comment
+Discount,0%,5%,no one,0,,,Invented limits: replace with your own
+Discount,above 5%,15%,Sales lead,4,Director,Pass to deputy,
+Discount,above 15%,25%,Director,8,Second director,Pass to deputy,A reason must be given
+Discount,above 25%,,refused,,,Reduce the scope,
+Time to pay,above 30 days,60 days,Finance,8,Director,Pass to deputy,
+Wording of terms,any edit,,Legal,16,Outside lawyer,Chase higher up. Silence never approves,Name each clause that changed
+Value in year one,20000 or more,,Director,8,Second director,Pass to deputy,
+Start of work,less than 10 working days away,,Delivery lead,8,Director,Pass to deputy,
